@@ -16,3 +16,11 @@ Pocket-friendly offers
 Fast turnaround
 Unique paperwork
 Any service that claims to be the best in the business will have Authors who will assist you in achieving that. Doing so will prove that the institution is worth your trust. To verify that, you wouldn’t have to risky spending a lot of money to pay for a low standard research paper.
+
+More Info:
+
+[Fast Papers](https://fastpapers.company.site/)
+
+[GUIDES ON HOW TO INFORM OTHERS ABOUT AN ENGLISH ARTICLE Forster](https://crockor.com.au/buy-sell-trade/everything-else/guides-on-how-to-inform-others-about-an-english-article_i213549)
+
+[Essays Editing Service: Quick Tips for Newbies](http://spa2014.trnava-vuc.sk/web/johnratts/home/-/blogs/essays-editing-service-quick-tips-for-newbies)
